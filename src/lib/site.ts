@@ -1,9 +1,9 @@
 // Links da página. Trocar aqui atualiza a página inteira.
 
-// CTA principal: abre o formulário de compra (CheckoutModal escuta os links para #comecar).
+// CTA principal: todos os botões de compra vão para a página de assinatura do HyperCash.
 export const CTA = {
   label: "Começar agora",
-  href: "#comecar",
+  href: "https://pay.hypercash.com.br/pt/subscription/a1d6960a-1888-4daa-b250-e08bbae7ba33",
 };
 
 // Número de WhatsApp comercial do CheckZap (botão flutuante e CTA final).

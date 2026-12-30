@@ -10,7 +10,8 @@ type Campo = Exclude<keyof Formulario, "czx" | "tempoMs">;
 const CAMPOS: Campo[] = ["nome", "oficina", "email", "whatsapp", "cpfCnpj"];
 const VAZIO: Record<Campo | "czx", string> = { nome: "", oficina: "", email: "", whatsapp: "", cpfCnpj: "", czx: "" };
 
-// Abre com qualquer link para #comecar (botões de CTA da página)
+// Fora de uso: a compra agora é no HyperCash (CTA.href em src/lib/site.ts).
+// Para voltar ao Pix do Asaas: montar <CheckoutModal /> em src/routes/index.tsx e usar "#comecar" no CTA.
 export function CheckoutModal() {
   const [aberto, setAberto] = useState(false);
   const [form, setForm] = useState(VAZIO);

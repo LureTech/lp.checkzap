@@ -8,7 +8,6 @@ import {
   BadgeCheck, Send, History, Lock, Flame, Video, CircleCheck, Smartphone,
 } from "lucide-react";
 import MockupCheckZap from "@/components/MockupCheckZap";
-import { CheckoutModal } from "@/components/CheckoutModal";
 import { Iphone16Pro } from "@/components/Iphone16Pro";
 import { Confetti } from "@/components/Confetti";
 import { Logo } from "@/components/Logo";
@@ -59,7 +58,6 @@ function LandingPage() {
       <CTAFinal />
       <Footer />
       <FloatingWhatsApp />
-      <CheckoutModal />
     </div>
     </MotionConfig>
   );
@@ -1605,7 +1603,7 @@ function PaginaCliente() {
 
 /* ---------------- IMPLANTAÇÃO AUTOMÁTICA ---------------- */
 const FUNIL = [
-  { t: "Seus dados e o Pix", d: "Direto aqui no site. O Pix confirma na hora." },
+  { t: "Seus dados e o pagamento", d: "Na página de pagamento, em poucos minutos." },
   { t: "Acesso criado em segundos", d: "A oficina e o dono no CheckZap. Seu WhatsApp já entra como dono." },
   { t: "Boas-vindas no zap e no e-mail", d: "Login, senha provisória e o link da primeira aula." },
   { t: "6 aulas curtas", d: "A oficina implanta sozinha, no ritmo dela." },

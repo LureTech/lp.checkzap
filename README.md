@@ -1,6 +1,8 @@
 # CheckZap · landing page
 
-Landing page do CheckZap com compra por Pix (Asaas). O formulário cria o cliente e a assinatura de R$ 97/mês no Asaas, mostra o Pix na própria página e avisa o CheckZap quando o pagamento cai.
+Landing page do CheckZap. Os botões de compra levam para a página de assinatura do HyperCash (`CTA.href` em `src/lib/site.ts`).
+
+O checkout antigo por Pix (Asaas) continua no código, mas fora da página. O webhook do Asaas segue ativo para as assinaturas criadas por ele. Os pagamentos do HyperCash ainda não avisam o CheckZap.
 
 ## Rodar no computador
 
@@ -35,5 +37,5 @@ npm run dev            # http://localhost:8080
 |---|---|
 | Textos e seções da página | `src/routes/index.tsx` |
 | Botão de compra, link do WhatsApp, domínio dos mockups | `src/lib/site.ts` |
-| Formulário e tela do Pix | `src/components/CheckoutModal.tsx` |
+| Formulário e tela do Pix do Asaas (fora de uso) | `src/components/CheckoutModal.tsx` |
 | Integração com o Asaas | `src/server/` |
